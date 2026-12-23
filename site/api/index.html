@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Roomtree API</title>
+<meta name="description" content="Every route of the Roomtree services.">
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="swagger-ui.css">
+<style>
+@font-face { font-family: Figtree; src: url(../figtree.woff2) format("woff2"); font-weight: 300 900; font-display: swap; }
+body { margin: 0; background: #fff; }
+header { padding: 14px max(5vw, 16px); background: #0a5cff; }
+header a { display: inline-flex; gap: 10px; align-items: center; color: #fff; font: 800 24px Figtree, system-ui, sans-serif; text-decoration: none; }
+header img { width: 40px; }
+:focus-visible { outline: 3px solid #ffb400; outline-offset: 3px; }
+/* The header above replaces the logo of Swagger UI; its list of services stays. */
+.swagger-ui .topbar { background: #0a5cff; padding: 0 0 14px; }
+.swagger-ui .topbar .link { display: none; }
+.swagger-ui .topbar .download-url-wrapper .select-label select { border-color: #fff; }
+</style>
+</head>
+<body>
+<header><a href="../"><img src="../icon.svg" alt="">Roomtree API</a></header>
+<main id="api"></main>
+<script src="swagger-ui-bundle.js"></script>
+<script src="swagger-ui-standalone-preset.js"></script>
+<script>
+// The documents come from the main branch, so this page never needs an update after an API change.
+const docs = 'https://raw.githubusercontent.com/roomtree-dev/roomtree/main/docs/api/';
+SwaggerUIBundle({
+  dom_id: '#api',
+  urls: ['dashboard', 'chat'].map((name) => ({ name, url: `${docs}${name}.yaml` })),
+  presets: [SwaggerUIBundle.presets.apis, SwaggerUIStandalonePreset],
+  layout: 'StandaloneLayout',
+  deepLinking: true,
+  validatorUrl: null,
+  // There is no public server to call.
+  supportedSubmitMethods: [],
+});
+</script>
+</body>
+</html>

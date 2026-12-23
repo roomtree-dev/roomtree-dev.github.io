@@ -1,0 +1,17 @@
+{
+  "name": "roomtree-website",
+  "private": true,
+  "license": "Apache-2.0",
+  "packageManager": "pnpm@10.33.2",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "mkdir -p dist && cp -R site/. dist && p=node_modules/swagger-ui-dist && cp $p/LICENSE $p/NOTICE $p/swagger-ui.css $p/swagger-ui-bundle.js $p/swagger-ui-standalone-preset.js dist/api",
+    "check": "biome check ."
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.12",
+    "swagger-ui-dist": "5.36.0"
+  }
+}
