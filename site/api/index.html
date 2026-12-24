@@ -30,7 +30,7 @@ header img { width: 40px; }
 const docs = 'https://raw.githubusercontent.com/roomtree-dev/roomtree/main/docs/api/';
 SwaggerUIBundle({
   dom_id: '#api',
-  urls: ['dashboard', 'chat'].map((name) => ({ name, url: `${docs}${name}.yaml` })),
+  urls: ['dashboard', 'chat', 'drive', 'mail', 'tasks'].map((name) => ({ name, url: `${docs}${name}.yaml` })),
   presets: [SwaggerUIBundle.presets.apis, SwaggerUIStandalonePreset],
   layout: 'StandaloneLayout',
   deepLinking: true,
